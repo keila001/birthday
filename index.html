@@ -1,0 +1,282 @@
+<!DOCTYPE html>
+<html lang="id">
+<head>
+
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+
+<title>Happy Birthday Sayanggku ❤️</title>
+
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+
+<link href="https://fonts.googleapis.com/css2?family=Poppins:wght@300;400;600&family=Playfair+Display:wght@700&family=Great+Vibes&display=swap" rel="stylesheet">
+
+<style>
+
+*{
+margin:0;
+padding:0;
+box-sizing:border-box;
+scroll-behavior:smooth;
+}
+
+body{
+
+font-family:'Poppins',sans-serif;
+background:#f8f3ef;
+overflow-x:hidden;
+color:#fff;
+
+}
+
+/* Loading */
+
+#loading{
+
+position:fixed;
+width:100%;
+height:100%;
+background:linear-gradient(135deg,#4b0f1f,#7b2334);
+
+display:flex;
+
+justify-content:center;
+
+align-items:center;
+
+flex-direction:column;
+
+z-index:9999;
+
+transition:1s;
+
+}
+
+#loading h1{
+
+font-size:65px;
+
+font-family:'Great Vibes',cursive;
+
+}
+
+#loading p{
+
+margin:20px;
+
+font-size:18px;
+
+opacity:.8;
+
+}
+
+#open{
+
+padding:16px 40px;
+
+border:none;
+
+border-radius:50px;
+
+background:#fff;
+
+color:#6a2332;
+
+font-size:17px;
+
+cursor:pointer;
+
+transition:.3s;
+
+}
+
+#open:hover{
+
+transform:scale(1.08);
+
+}
+
+/* Hero */
+
+.hero{
+
+height:100vh;
+
+display:flex;
+
+justify-content:center;
+
+align-items:center;
+
+text-align:center;
+
+background:
+
+linear-gradient(rgba(65,15,24,.55),rgba(65,15,24,.55)),
+
+url("images/1.jpg");
+
+background-size:cover;
+
+background-position:center;
+
+}
+
+.box{
+
+backdrop-filter:blur(15px);
+
+background:rgba(255,255,255,.15);
+
+padding:45px;
+
+border-radius:25px;
+
+width:90%;
+
+max-width:700px;
+
+}
+
+.box h2{
+
+font-family:'Great Vibes';
+
+font-size:50px;
+
+}
+
+.box h1{
+
+font-family:'Playfair Display';
+
+font-size:58px;
+
+margin:15px 0;
+
+}
+
+.box p{
+
+letter-spacing:2px;
+
+}
+
+.scroll{
+
+margin-top:35px;
+
+animation:updown 1.5s infinite;
+
+font-size:30px;
+
+}
+
+@keyframes updown{
+
+0%{
+
+transform:translateY(0);
+
+}
+
+50%{
+
+transform:translateY(10px);
+
+}
+
+100%{
+
+transform:translateY(0);
+
+}
+
+}
+
+/* Floating Hearts */
+
+.heart{
+
+position:fixed;
+
+bottom:-50px;
+
+font-size:20px;
+
+animation:float 7s linear forwards;
+
+pointer-events:none;
+
+}
+
+@keyframes float{
+
+0%{
+
+transform:translateY(0);
+
+opacity:0;
+
+}
+
+20%{
+
+opacity:1;
+
+}
+
+100%{
+
+transform:translateY(-120vh);
+
+opacity:0;
+
+}
+
+}
+
+</style>
+
+</head>
+
+<body>
+
+<div id="loading">
+
+<h1>🤎</h1>
+
+<p>Someone has something special for you...</p>
+
+<button id="open">
+
+Open Your Gift 🎁
+
+</button>
+
+</div>
+
+<section class="hero">
+
+<div class="box">
+
+<h2>Happy Birthday</h2>
+
+<h1>Sayanggku ❤️</h1>
+
+<p>
+
+Happy 19th Birthday
+
+</p>
+
+<div class="scroll">
+
+↓
+
+</div>
+
+</div>
+
+</section>

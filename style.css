@@ -1,0 +1,193 @@
+<style>
+
+/* ===== GALLERY ===== */
+
+.gallery-title{
+
+text-align:center;
+padding:80px 20px 40px;
+background:#f8f3ef;
+color:#5a1f2d;
+
+}
+
+.gallery-title h2{
+
+font-family:'Playfair Display',serif;
+font-size:42px;
+
+}
+
+.gallery-title p{
+
+margin-top:15px;
+color:#8b5b64;
+
+}
+
+.gallery{
+
+background:#f8f3ef;
+padding:20px;
+
+display:grid;
+
+grid-template-columns:repeat(auto-fit,minmax(250px,1fr));
+
+gap:20px;
+
+}
+
+.photo{
+
+overflow:hidden;
+
+border-radius:20px;
+
+box-shadow:0 15px 35px rgba(0,0,0,.12);
+
+transition:.4s;
+
+background:white;
+
+}
+
+.photo:hover{
+
+transform:translateY(-8px);
+
+}
+
+.photo img{
+
+width:100%;
+
+height:340px;
+
+object-fit:cover;
+
+transition:.5s;
+
+display:block;
+
+}
+
+.photo:hover img{
+
+transform:scale(1.08);
+
+}
+
+/* ===== LOVE QUOTE ===== */
+
+.quote{
+
+padding:90px 25px;
+
+text-align:center;
+
+background:linear-gradient(180deg,#f8f3ef,#f2e5dc);
+
+color:#6d2333;
+
+}
+
+.quote h2{
+
+font-family:'Great Vibes';
+
+font-size:55px;
+
+margin-bottom:20px;
+
+}
+
+.quote p{
+
+max-width:700px;
+
+margin:auto;
+
+line-height:2;
+
+font-size:18px;
+
+}
+
+</style>
+
+<section class="gallery-title">
+
+<h2>Our Memories 🤎</h2>
+
+<p>Every picture tells a story.</p>
+
+</section>
+
+<section class="gallery">
+
+<div class="photo">
+<img src="images/1.jpg">
+</div>
+
+<div class="photo">
+<img src="images/2.jpg">
+</div>
+
+<div class="photo">
+<img src="images/3.jpg">
+</div>
+
+<div class="photo">
+<img src="images/4.jpg">
+</div>
+
+<div class="photo">
+<img src="images/5.jpg">
+</div>
+
+<div class="photo">
+<img src="images/6.jpg">
+</div>
+
+<div class="photo">
+<img src="images/7.jpg">
+</div>
+
+<div class="photo">
+<img src="images/8.jpg">
+</div>
+
+<div class="photo">
+<img src="images/9.jpg">
+</div>
+
+<div class="photo">
+<img src="images/10.jpg">
+</div>
+
+</section>
+
+<section class="quote">
+
+<h2>For You ❤️</h2>
+
+<p>
+
+Terima kasih karena sudah hadir di hidupku.
+
+Terima kasih sudah menjadi seseorang yang selalu berhasil membuat hari-hariku lebih indah.
+
+Aku bersyukur bisa mengenal kamu.
+
+Semoga di umurmu yang ke-19 ini semua doa, harapan, dan cita-citamu satu per satu menjadi nyata.
+
+Tetap jadi pribadi yang baik, tetap tersenyum, dan jangan pernah menyerah.
+
+Aku akan selalu mendoakan yang terbaik untukmu.
+
+Happy Birthday, Sayanggku. 🤍
+
+</p>
+
+</section>
